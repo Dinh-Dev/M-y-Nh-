@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #FAE9E2;
+    color: #333;
+}
+.container{
+    max-width: 1200px;
+    margin: auto;
+    background: #FAE9E2;
+}
+.search-container {
+  display: flex; /* Căn chỉnh input và button cạnh nhau */
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  overflow: hidden; /* Giữ cho border-radius hoạt động tốt */
+  width: 300px;
+}
+
+.search-input {
+  flex-grow: 1; /* Input chiếm hết không gian */
+  border: none;
+  padding: 10px;
+  outline: none; /* Bỏ đường viền khi focus */
+}
+
+.search-button {
+  background-color: #f1f1f1;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.search-button i {
+  color: #555;
+}
